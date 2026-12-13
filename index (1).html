@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Hashir Umer | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style (2).css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#home">Muhammad Hashir Umer | Web Developer</a>
+    <button id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1>Hi, I’m Muhammad Hashir. I build websites.</h1>
+        <p>Software engineering student interested in Web development and clean, easy-to-use design.</p>
+        <a class="btn" href="#projects">See my projects</a>
+      </div>
+      <img class="profile" src="p-pic.jpeg" alt="Profile picture of Ali Ahmed">
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I enjoy turning ideas into working web pages. I am currently learning web engineering and building projects each semester.</p>
+      <ul class="skills">
+        <li>Express.js</li><li>JavaScript</li><li>MongoDB</li><li>React</li><li>Java</li><li>Git and GitHub</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li><strong>B.Sc Software Engineering</strong><span>UET Taxila, 2024 to 2028</span></li>
+        <li><strong>Intermediate (Pre-Engineering)</strong><span>Air Base Sargodha, 2021 to 2023</span></li>
+        <li><strong>Matriculation (Science)</strong><span>Fazmic Sargodha, 2019 to 2021</span></li>
+      </ol>
+    </section>
+
+    <section id="projects">
+      <h2>Semester projects</h2>
+      <div class="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="web">Web</button>
+        <button data-filter="software">Software</button>
+      </div>
+      <div class="grid">
+        <article data-type="web">
+          <img src="project_1.png" alt="Online book store preview">
+          <h3>Smart Connect Doctor AI</h3>
+          <p>A real world full-stack app with built in agentic AI for 24/7 queries addressing.</p>
+        </article>
+        <article data-type="software">
+          <img src="project_2.png" alt="Digital Queue Management">
+          <h3>Digital Queue management system</h3>
+          <p>A real world system that tracks user's tokens while using specific algorithm.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form id="form" novalidate>
+        <label>Name <input id="name" type="text"></label>
+        <label>Email <input id="email" type="email"></label>
+        <label>Message <textarea id="message" rows="4"></textarea></label>
+        <button class="btn" type="submit">Check message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Muhammad Hashir | All Rights Reserved.</footer>
+  <script src="script (1).js"></script>
+</body>
+</html>
